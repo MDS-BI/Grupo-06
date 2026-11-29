@@ -474,7 +474,7 @@ Cada integrante debe pegar aquí los prompts que envió desde su propio equipo, 
 | Bastián Domke | Claude Code | Incorporado (sección A2) |
 | Bastián Domke | Copilot CLI | Pendiente de exportar |
 | Valentina Barrientos | — | Pendiente |
-| Julio Castro | — | Pendiente |
+| Julio Castro | OpenCode | Incorporado (sección E.2) |
 | Franco García | — | Pendiente |
 | Joaquín Westermeier | — | Pendiente |
 | Maximiliano Cid | OpenCode | Incorporado (sección E.1) |
@@ -565,6 +565,327 @@ Núcleo y auditoría: reglas.js, almacenamiento.js, ordenes-compra.js, recepcion
 T101 → T104 → T109 → T118 → T110 solo backend (credito_a_favor) → T150 solo backend (autoría/filtros) → T151 → T140
 ```
 
+### E.2 Julio Castro
+
+- **Herramienta**: OpenCode (Linux)
+- **Fuente**: historial local (`~/.local/share/opencode/opencode.db`) del equipo de Julio Castro (`jucastro16`), en 18 sesiones entre el 3 y el 29 de noviembre de 2026.
+- **Comando usado**: versión Linux del script de la sección anterior, ejecutada sobre la base local en modo solo lectura:
+  `python3 extraer_prompts.py ~/.local/share/opencode/opencode.db > mis_prompts.md`
+- **Criterio de transcripción**: los prompts se transcriben de forma literal. Se omitieron los mensajes sintéticos de continuación automática (`Continue if you have next steps, or stop and ask for clarification if you are unsure how to proceed.`) que OpenCode inserta tras compactar el contexto, por no ser texto escrito por el integrante, y se excluyó la sesión que genera esta subsección. También se excluyeron las sesiones ajenas al repositorio (instalación de paquetes, Jupyter, cómics, etc.); se conservaron las sesiones con directorio del proyecto o que lo mencionan explícitamente.
+
+**JC-01** · 2026-11-03 15:58 · Reescritura de `tasks.md` del módulo 002 · `ses_e5d393610ffeowbsMqgal7Wh06`
+
+- **Resultado**: commit `49ed964` — _US change 6_ (reescritura de `tasks.md`, 2026-11-03 16:05; sección D)
+
+```text
+Dentro de la carpeta Grupo06 en el escritorio, reescribe tasks.md del modulo 002, para que cumpla con las spec.md del mismo modulo
+```
+
+**JC-02** · 2026-11-03 16:01 · Precisión de la ruta del repositorio · `ses_e5d393610ffeowbsMqgal7Wh06`
+
+```text
+maneja los archivos de home/julio/Escritorio/Grupo-06/specs
+```
+
+**JC-03** · 2026-11-17 15:31 · Abrir en VS Code la página web del proyecto · `ses_e1538c1bcffets6nf4q5ZUe1Gu`
+
+- **Resultado**: sin commit (ejecución local)
+
+```text
+Can you open the web page created with sdd on the Grupo-06 folder in vscode?
+```
+
+**JC-04** · 2026-11-17 15:54 · `/speckit.analyze` sobre el repositorio · `ses_e1523fde2ffexHprV7H0wzvbiI`
+
+- **Resultado**: commit `35ec3e4` — _Specify.analyze + US format fix_ (2026-11-18; normalización de US, C-06)
+
+```text
+/speckit.analyze Grupo-06
+```
+
+**JC-05** · 2026-11-17 16:04 · `/speckit.clarify`: formato uniforme de historias · `ses_e1523fde2ffexHprV7H0wzvbiI`
+
+```text
+/speckit.clarify Escribe todas las historias usuario en el mismo formato, manten la información que existe en spec.md
+```
+
+**JC-06** · 2026-11-17 16:04 · Acotar la instrucción al módulo 002 · `ses_e1523fde2ffexHprV7H0wzvbiI`
+
+```text
+continua la prompt anterior pero solo en el modulo 002
+```
+
+**JC-07** · 2026-11-17 16:05 · `/speckit.clarify`: historias del módulo 002 · `ses_e1523fde2ffexHprV7H0wzvbiI`
+
+```text
+/speckit.clarify escribe todas las historias de usuario del modulo 002 en el mismo formato, manten toda la informacion dn spec.md
+```
+
+**JC-08** · 2026-11-23 12:32 · Comando Spec Kit · `ses_df6f63a7effe4G3wksy32v1pl6`
+
+- **Resultado**: commits `5e7beef` (13:06) y `bc05d9b` (13:12) — _Speckit analyze + specify_ y _Arregle muchas cosas_ (sección D)
+
+```text
+speckit.analyze
+```
+
+**JC-09** · 2026-11-23 12:36 · Aplicación de todas las recomendaciones · `ses_df6f63a7effe4G3wksy32v1pl6`
+
+```text
+ejecuta todas las recomendaciones
+```
+
+**JC-10** · 2026-11-23 13:06 · Resumen de avance y pendientes para un compañero · `ses_df6f63a7effe4G3wksy32v1pl6`
+
+```text
+Hazme un resumen de lo que hiciste y todo lo que falta por hacer, para mandarla a un compañero de trabajo
+```
+
+**JC-11** · 2026-11-23 13:08 · Copiar la respuesta al portapapeles · `ses_df6f63a7effe4G3wksy32v1pl6`
+
+```text
+copia tu respuesta al portapapeles
+```
+
+**JC-12** · 2026-11-24 17:15 · Aplicación de todas las recomendaciones · `ses_df0d1116cffeAS9QngqdIYwgmI`
+
+- **Resultado**: commit `3bc809e` — _Speckit Analayze + Correcciones_ (2026-11-24 17:28; sección D). Se omitió un mensaje vacío enviado a las 17:11.
+
+```text
+ejecuta todas las recomendaciones
+```
+
+**JC-13** · 2026-11-24 17:21 · Cierre de la corrección de `tasks.md` y lista de pendientes · `ses_df0d1116cffeAS9QngqdIYwgmI`
+
+```text
+termina la corrección de tasks y hazme una lista de lo que quedó por hacer
+```
+
+**JC-14** · 2026-11-24 17:28 · Lista de tareas paralelizables en tres dispositivos · `ses_df0d1116cffeAS9QngqdIYwgmI`
+
+```text
+Hazme una lista de cosas para hacer que se pueden hacer simultaneamente en 3 dispositivos
+```
+
+**JC-15** · 2026-11-24 17:29 · Auditoría de deuda documental (subagente `@explore`) · `ses_df0bfc914ffeP44Ggjrnd4abab`
+
+- **Resultado**: sin commit (investigación en modo solo lectura)
+
+```text
+Investigación SOLAMENTE, sin editar archivos ni hacer commits. Proyecto: /home/julio/Escritorio/Grupo-06, feature specs/002-modulo-adquisiciones-compras. Analiza con nivel muy thorough las tareas pendientes T101, T104, T109, T110, T118 y T140 de tasks.md, relacionadas con FR-026/FR-029 y data-model.md §10. Lee el código real en src/compras/reglas.js, almacenamiento.js, solicitudes.js, cotizaciones.js, recepciones.js, devoluciones.js, facturas.js, trazabilidad.js y las pruebas tests/integration/compras/casos-limite.test.js, trazabilidad.test.js, flujo-compras.test.js y tests/unit/compras/reglas.test.js. Devuelve: (1) funciones y líneas exactas donde se implementan hoy las transiciones, anulaciones, motivo_anulacion, credito_a_favor y cierre de OC; (2) qué falta exactamente para cada tarea; (3) propuesta concreta de cambios por archivo, con nombres de funciones y puntos de extensión; (4) pruebas específicas a agregar/modificar con nombre de caso y datos mínimos; (5) riesgos de regresión y orden recomendado. No escribas código en archivos.
+```
+
+**JC-16** · 2026-11-24 17:29 · Auditoría de UI y permisos (subagente `@explore`) · `ses_df0bfc218ffe0RLpzrK8a9BJ3N`
+
+- **Resultado**: sin commit (investigación en modo solo lectura)
+
+```text
+Investigación SOLAMENTE, sin editar archivos ni hacer commits. Proyecto: /home/julio/Escritorio/Grupo-06, feature specs/002-modulo-adquisiciones-compras. Analiza con nivel muy thorough las tareas pendientes/parciales T125, T126, T127, T128, T129, T130, T131, T132, T133, T134 de tasks.md (Fases 17-18: navegación agrupada, modo lectura, filtros, bloqueo de acceso, historial/export, encabezado, proveedores). Lee src/compras/vista.js, exportacion.js, proveedores.js, visibilidad.js, almacenamiento.js, src/app.js, index.html, src/styles.css y pruebas tests/integration/compras/vista.test.js, proveedores.test.js, permisos.test.js (si existe), tests/unit/compras/visibilidad.test.js y tests/unit/compras/exportacion.test.js. También lee la matriz FR-033 y FR-034 de spec.md. Devuelve: (1) estructura actual de TABS, side-nav, render*, irA, data-ir/data-traza-ir y encabezado con líneas exactas; (2) cómo usar vistasVisibles()/nivelVista(); (3) propuesta concreta de cambios por archivo para cada tarea; (4) pruebas a agregar/modificar; (5) orden de ejecución y conflictos de archivos. No escribas código en archivos.
+```
+
+**JC-17** · 2026-11-24 17:29 · Auditoría de panel y sesión (subagente `@explore`) · `ses_df0bfbc06ffeWLEJnqR89JzrQP`
+
+- **Resultado**: sin commit (investigación en modo solo lectura)
+
+```text
+Investigación SOLAMENTE, sin editar archivos ni hacer commits. Proyecto: /home/julio/Escritorio/Grupo-06, feature specs/002-modulo-adquisiciones-compras. Analiza con nivel muy thorough las tareas pendientes/parciales T137, T139, T142, T150, T151, T153, T154 de tasks.md (panel FR-035, solicitudes para cinco roles, pruebas de sesión y documentación). Lee src/compras/panel.js, solicitudes.js, autenticacion.js, almacenamiento.js, semilla.json, vista.js, exportacion.js, src/app.js, README.md, quickstart.md y pruebas tests/integration/compras/catalogo-panel.test.js, flujo-compras.test.js, autenticacion.test.js, helpers.js, vista.test.js. También lee FR-035, FR-036, FR-037 y data-model.md §8. Devuelve: (1) estado actual de construirPanel(), acciones rápidas, helpers de sesión, visibilidad de solicitudes y exportación; (2) gap exacto por tarea con líneas; (3) propuesta concreta de cambios por archivo; (4) pruebas específicas a agregar/modificar; (5) dependencias y orden recomendado. No escribas código en archivos.
+```
+
+**JC-18** · 2026-11-24 17:32 · Encargo de panel, datos y documentación · `ses_df0bd296effed6qzikk0ZsZ66U`
+
+- **Resultado**: sin commit propio identificado; las tareas T137/T139 se completan en `a510a10` (Franco García, 2026-11-25, sección D)
+
+```text
+Panel, datos y documentación	panel.js, semilla.json, catalogo-panel.test.js, autenticacion.test.js, README.md, plan.md, contracts/exportacion-e-integracion.md, quickstart.md	T137 → T139 → T142 → T153 → T143 → T154 
+```
+
+**JC-19** · 2026-11-24 17:44 · Continuación del encargo · `ses_df0bd296effed6qzikk0ZsZ66U`
+
+```text
+continue
+```
+
+**JC-20** · 2026-11-24 17:33 · Contexto de tareas para implementar (subagente `@explore`) · `ses_df0bc9256ffeSLTYMn18T4vRS4`
+
+- **Resultado**: sin commit (investigación en modo solo lectura)
+
+```text
+Explora el repositorio en /home/julio/Escritorio/Grupo-06 ( thoroughness: very thorough ). Necesito un informe detallado en español para implementar las tareas T137, T139, T142, T153, T143 y T154 de specs/002-modulo-adquisiciones-compras/tasks.md. NO modifiques ningún archivo; solo investiga.
+
+Investiga y reporta:
+1. El texto exacto y completo de FR-035, FR-037, FR-017, FR-018, FR-020, FR-034, FR-036 en specs/002-modulo-adquisiciones-compras/spec.md, y los escenarios de US5 y US12 relacionados con pendientes del panel, indicadores y rol fijo.
+2. El contenido de data-model.md §8 (indicadores y reglas de cálculo del panel) y cualquier regla sobre cambios bancarios, alertas de fraude, tasa de rechazo, gasto del período, facturas en riesgo de pago tardío.
+3. El estado actual de src/compras/panel.js, src/compras/visibilidad.js, src/compras/almacenamiento.js, src/compras/reglas.js, src/compras/facturas.js, src/compras/ordenes-compra.js, src/compras/solicitudes.js, src/compras/devoluciones.js y cualquier módulo relevante para los datos del panel (funciones exportadas, firmas, how se calculan cosas).
+4. El contenido de tests/integration/compras/catalogo-panel.test.js y tests/integration/compras/autenticacion.test.js: estructura, helpers, tests existentes relacionados con panel y sesión/rol, cómo cargan semilla y cómo simulan usuario.
+5. README.md (especialmente líneas 25-45 y 120-135), specs/002-modulo-adquisiciones-compras/plan.md (tabla de Deuda conocida y árbol de código), y contracts/exportacion-e-integracion.md (nombres de archivo).
+6. Cómo se ejecutan las pruebas, lint y typecheck (package.json, pyproject.toml, eslint.config.mjs).
+7. Estado actual de los archivos modificados en git (git status) y contenido de tasks.md en las filas T137-T155 y las notas de dependencias.
+8. Cualquier dato en semilla.json relevante para: cambios bancarios recientes (<30 días), alertas de fraude, facturas no aprobadas, devoluciones pendiente_aprobacion, solicitudes aprobadas sin cotizar, OC sin recepción, recepciones parciales, facturas con discrepancia.
+
+Devuelve un informe estructurado con citas de archivo:línea. Incluye el texto literal de FR-035 y data-model §8. No resumas demasiado: necesito precisión.
+```
+
+**JC-21** · 2026-11-24 17:48 · Guion para el Trabajo MDS basado en el repositorio · `ses_df0aee1a7ffek9EfPffIIzhGHW`
+
+- **Resultado**: sin commit (documento PDF generado en el Escritorio)
+
+```text
+basado en el repositorio, crea un guion que cumpla con la pauta que está en /home/julio/Escritorio y se llama Trabajo MDS
+```
+
+**JC-22** · 2026-11-24 17:52 · Versión PDF del guion · `ses_df0aee1a7ffek9EfPffIIzhGHW`
+
+```text
+basado en el repositorio, crea un guion en pdf en el escritorio que cumpla con la pauta que está en /home/julio/Escritorio y se llama Trabajo MDS
+```
+
+**JC-23** · 2026-11-24 17:54 · Confirmación · `ses_df0aee1a7ffek9EfPffIIzhGHW`
+
+```text
+si
+```
+
+**JC-24** · 2026-11-24 17:54 · Confirmación · `ses_df0aee1a7ffek9EfPffIIzhGHW`
+
+```text
+ok
+```
+
+**JC-25** · 2026-11-24 17:48 · Verificación del comportamiento real de la UI (subagente `@explore`) · `ses_df0ae62e7ffe0U2cDrh3a3V2mG`
+
+- **Resultado**: sin commit (investigación en modo solo lectura)
+
+```text
+Investiga de forma muy thorough el repositorio /home/julio/Escritorio/Grupo-06 (solo lectura, no modifiques archivos) para determinar el comportamiento REAL de la aplicación que se debe demostrar en vivo. Resuelve contradicciones entre README.md (dice que hay selector "Rol Activo" en barra superior y clave Compras2026) y spec.md/quickstart.md (dicen que el rol queda fijo, sin selector; indica que intenta login con nombre para jefe_compras). Revisa index.html, src/app.js, src/compras/autenticacion.js, almacenamiento.js, vista.js, reglas.js, module-config.js y semilla.json según sea necesario. Informa exactamente: (1) pantalla de acceso: campos, roles que piden nombre, clave, comportamiento al cambiar rol si existe selector; (2) navegación lateral real: secciones/grupos y vistas por rol; (3) nombres y ubicación de acciones en panel y pestañas; (4) flujo mínimo demostrable paso a paso en la UI para solicitud -> aprobación -> cotización -> OC -> recepción -> factura con datos semilla, indicando dónde están los botones si puedes; (5) qué datos sensibles se muestran enmascarados para cada rol y si admin_ti puede editar cuenta; (6) estado real de pruebas/lint/build si es rápido de verificar desde package.json o docs (no ejecutes tests largos). Incluye rutas y números de línea para los hallazgos clave y sé explícito cuando algo NO esté implementado.
+```
+
+**JC-26** · 2026-11-24 18:09 · Modo de presentación para el directorio interno · `ses_df09b5ba2ffez97vLPflyIRvOI`
+
+- **Resultado**: commit `970b894` — _Eliminación de inicio de sesion rapido_ (2026-11-24 18:19; incluye el modo de presentación, sección D)
+
+```text
+Haz que el directorio interno solo sea accesible activando un nuevo modo de presentación. Crea un botón para activarlo
+```
+
+**JC-27** · 2026-11-24 18:15 · Confirmación · `ses_df09b5ba2ffez97vLPflyIRvOI`
+
+```text
+Si
+```
+
+**JC-28** · 2026-11-24 18:09 · Exploración del directorio interno y modos (subagente `@explore`) · `ses_df09b34b4ffeyuuWIUyEJqHJlB`
+
+- **Resultado**: sin commit (investigación en modo solo lectura)
+
+```text
+Explora el repositorio en /home/julio/Escritorio/Grupo-06 (nivel very thorough). Necesito entender: (1) qué es el "directorio interno" (directorio/internal directory) en la app, dónde está implementado y cómo se muestra actualmente; (2) si existe algún concepto de "modo de presentación" o modos de visualización alternativos; (3) dónde están los botones/controles de la UI principal y cómo se estructura el código (archivos, frameworks, convenciones); (4) si hay specs/tests relacionados con directorio interno o modos. No modifiques nada: solo lectura/búsqueda. Devuelve rutas de archivos con números de línea y un resumen claro de hallazgos y posible puntos de cambio.
+```
+
+**JC-29** · 2026-11-25 22:01 · Copia de la tabla de hallazgos al portapapeles · `ses_deaac15ebffekRIGMeATr3pXGt`
+
+- **Resultado**: commit `06b5175` — _Analyze + Corrección de hallazgos_ (2026-11-25 22:31; sección D). Se omitió un mensaje vacío enviado a las 21:49.
+
+```text
+Copia la tabla de hallazgos como una tabla al portapapeles
+```
+
+**JC-30** · 2026-11-25 22:06 · Corrección del conteo de usuarios del README · `ses_deaac15ebffekRIGMeATr3pXGt`
+
+```text
+en el readme hay 8  usuarios, en realidad solo hay 7
+```
+
+**JC-31** · 2026-11-25 22:07 · Propuesta para agregar un usuario · `ses_deaac15ebffekRIGMeATr3pXGt`
+
+```text
+Cómo agregarías un usuario para mantener lo que está en el readme
+```
+
+**JC-32** · 2026-11-25 22:09 · Nueva sesión con el contexto de `/speckit.analyze` · `ses_deaac15ebffekRIGMeATr3pXGt`
+
+```text
+crea una nueva sesión con contexto del resultado de /speckit.analyze
+```
+
+**JC-33** · 2026-11-25 22:12 · Preparación para corregir los resultados de `/speckit.analyze` · `ses_dea965973ffejei403g3NvjXBm`
+
+- **Resultado**: commit `06b5175` — _Analyze + Corrección de hallazgos_ (2026-11-25 22:31; sección D)
+
+```text
+Lo siquiente son los resultados de un speckit/analyze, leelos y preparate para corregirlos con otro prompt
+```
+
+**JC-34** · 2026-11-25 22:13 · Tabla de hallazgos entregada al agente · `ses_dea965973ffejei403g3NvjXBm`
+
+```text
+| ID | Categoría | Severidad | Ubicación(es) | Resumen | Recomendación |
+|----|-----------|-----------|---------------|---------|---------------|
+| I1 | Inconsistencia | HIGH | `tasks.md:482-483` vs `tasks.md:453-464`, `tasks.md:468`, `plan.md:173-174` | La tabla «Deuda conocida» marca T121-T144 y T146-T155 como **En curso** y lista pendientes T150/T151/T153-T155, pero el propio archivo (línea 468), el estado de fases y `plan.md` las dan por **cerradas con nota**; además T150/T151/T153-T155 están `[x]`. | Actualizar la tabla a «Cerrada con nota» y dejar solo el recorrido manual de `quickstart.md` como pendiente real. |
+| I2 | Inconsistencia | HIGH | `plan.md:219` vs `plan.md:202-207`, `plan.md:143-152` | Queda un «**Pendiente**: completar navegación agrupada, modo lectura, filtros por rol, encabezado, panel FR-035 y pruebas SC-015/016/017», pese a que esas fases figuran cerradas y verificadas. | Eliminar o reemplazar la nota obsoleta por el estado cerrado. |
+| D1 | Duplicación | HIGH | `tasks.md:408`/`tasks.md:695` (T156) y `tasks.md:411`/`tasks.md:696` (T159) | T156 y T159 están definidas dos veces con redacción distinta; además replican la sección «Funciones puras de visibilidad sensible» de `plan.md:245-247`. | Conservar una única definición canónica por tarea y eliminar la sección duplicada. |
+| I3 | Inconsistencia | MEDIUM | `tasks.md:9`, `tasks.md:11` vs `spec.md:392`, `tasks.md:682` | La «Organización» enumera US1–US12 y omite **US13**, que existe en `spec.md` y se mapea a T161-T168. | Añadir US13 a la enumeración y a la nota de alineación. |
+| I4 | Cobertura/Trazabilidad | MEDIUM | `tasks.md:582, 603, 608, 646` | Las filas FR-004, FR-025, FR-030 y SC-009 no referencian las tareas canónicas de Fase 21 (T156–T160), aunque el resto de la documentación las declara implementación central. | Añadir T156–T160 a las filas de trazabilidad correspondientes. |
+| I5 | Inconsistencia | MEDIUM | `plan.md:94-122` vs `plan.md:223-228`, `tasks.md:440-446` | El árbol de código de `plan.md` omite `gobernanza.js`, `auditoria.js`, `administracion.js` y tests (`usuarios`, `otp`, `auditoria-forense`, `catalogos-bancarios`, `visibilidad-sensible`) que sí se usan en Fases 21–23. | Actualizar el árbol de estructura del proyecto. |
+| I6 | Inconsistencia | MEDIUM | `tasks.md:489-511` | Las dependencias de fases no incluyen la **Fase 22** (catálogos bancarios), ni su relación con Fase 21/23. | Agregar la entrada de dependencia de Fase 22. |
+| I7 | Inconsistencia | MEDIUM | `tasks.md:152` vs `spec.md:496-504` | T047 define indicadores fijos (monto comprometido, órdenes abiertas, facturas aprobadas) que difieren de los indicadores por rol de FR-035; a diferencia de T044/T046/T049, no está marcada como reemplazada por T137. | Marcar T047 como sustituida por T137 o reconciliar su contenido. |
+| U1 | Subespecificación | MEDIUM | `spec.md:92-94, 513, 552` vs `spec.md:561` | FR-040 y US1 esc. 8 exigen una columna/búsqueda por **Contacto**, pero `CONTACTO_PROVEEDOR` queda fuera del MVP; no se aclara si «Contacto» proviene de campos maestros del proveedor. | Explicitar el origen del dato «Contacto» (campos del proveedor) o ajustar el alcance. |
+| A1 | Ambigüedad | MEDIUM | `spec.md:510` | FR-037 menciona un «distintivo de control de roles solo para `admin_ti`» sin definición funcional ni criterio de prueba. | Definir su comportamiento o eliminarlo del requisito. |
+| I8 | Inconsistencia | MEDIUM | `spec.md:6` vs `tasks.md:396, 455` | La spec declara «implementación completada», mientras T144/T155/T168 están `[x]` pero su texto conserva el recorrido manual de `quickstart.md` como validación pendiente. | Unificar como «cerrada con nota» y registrar el recorrido manual como validación externa separada. |
+| D2 | Duplicación | MEDIUM | `spec.md:131-140`, `plan.md:143-174`, `tasks.md:453-483` | El «Estado de las Fases 17–23» y la «Deuda conocida» se replican en tres artefactos y ya divergen (I1/I2). | Declarar una fuente canónica (p. ej. `tasks.md`) y que los demás la referencien. |
+| A2 | Ambigüedad | LOW | `spec.md:363, 491` | «un `jefe_compras` distinto de quien registró y que no haya recepcionado» no aclara si «quien registró» es quien registró la devolución o la recepción. | Redactar explícitamente ambos sujetos. |
+| I9 | Inconsistencia | LOW | `spec.md:513` vs `spec.md:600`, `tasks.md:52` | FR-040 pide «al menos ocho proveedores», mientras SC-019 y la semilla fijan 12. No es conflicto, pero puede confundir. | Alinear la cifra o aclarar que 12 satisface el mínimo. |
+| I10 | Inconsistencia | LOW | `plan.md:148` vs `spec.md:576` | Métricas de verificación redactadas distinto («27 archivos… 56 omitidas» vs «27 archivos aprobados y 10 omitidos…»). | Unificar la métrica. |
+| I11 | Terminología | LOW | `spec.md`, `plan.md`, `tasks.md` | Uso intercambiable de «jefe de compras», «Jefe de compras» y `jefe_compras`. | Estandarizar el rol técnico `jefe_compras` y reservar el nombre natural para prosa. | 
+```
+
+**JC-35** · 2026-11-25 22:17 · Ejecución del plan de corrección · `ses_dea965973ffejei403g3NvjXBm`
+
+```text
+ejecuta el plan
+```
+
+**JC-36** · 2026-11-25 22:42 · Corrección de hallazgos de prioridad alta · `ses_dea84eb79ffenCgNAmU0j4GkCK`
+
+- **Resultado**: commit `5805118` — _Segundo analyze + correcion_ (2026-11-25 22:55; sección D)
+
+```text
+arregla todo lo que tenga prioridad high
+```
+
+**JC-37** · 2026-11-25 22:45 · Auditoría cruzada de `spec.md`, `plan.md`, `tasks.md` y `README.md` · `ses_dea84eb79ffenCgNAmU0j4GkCK`
+
+```text
+Tu ÚNICO objetivo ahora es auditar y garantizar coherencia total de datos, cifras, nombres, reglas y arquitectura entre estos 4 documentos:
+- `specs/002-modulo-adquisiciones-compras/spec.md`
+- `specs/002-modulo-adquisiciones-compras/plan.md`
+- `specs/002-modulo-adquisiciones-compras/tasks.md`
+- `README.md`
+
+**REGLA ESTRICTA:** NO modifiques ningún archivo dentro de `src/`, `tests/` ni `index.html`. Usa `src/compras/semilla.json`, `src/compras/` y la salida real de `npx vitest run` únicamente como **fuente de verdad de solo lectura** para verificar que la documentación refleja exactamente lo implementado.
+
+Realiza esta auditoría cruzada punto por punto y corrige cualquier discrepancia en los 4 archivos Markdown:
+
+1. **Usuarios, credenciales y conteos exactos (`semilla.json` como fuente única):**
+   - Lee `src/compras/semilla.json` y cuenta el número exacto de usuarios, proveedores, insumos/productos y documentos iniciales.
+   - Verifica que `README.md`, `spec.md`, `plan.md` y `tasks.md` reporten **exactamente el mismo número de usuarios** (sin mezclar "siete" en un párrafo y "ocho" en otro), con los mismos nombres, roles técnicos (`solicitante`, `comprador`, `jefe_compras`, `bodega`, `admin_ti`), RUTs Módulo 11, correos corporativos y clave `Compras2026`.
+
+1. **Coherencia de flujos de Login, Modo Demo / Modo Real y Modo Presentación:**
+   - Revisa `index.html` y `src/app.js` / `src/compras/autenticacion.js` para confirmar exactamente cómo funciona el portal de acceso (paleta GitHub Dark `#0D1117`/`#161B22`/`#2F81F7`, campo dual correo/RUT, conmutador `Modo Demo` / `Modo Real` con datos separados y botón/toggle `Modo presentación` sin el antiguo fieldset `MODO DE DATOS`).
+   - Asegúrate de que `spec.md`, `plan.md`, `tasks.md` y `README.md` describan este flujo con los **mismos términos exactos**, sin menciones residuales a controles eliminados.
+
+1. **Matriz RBAC, privacidad de RUT/bancos y gobernanza `admin_ti`:**
+   - Comprueba que la matriz de permisos, el enmascaramiento de RUT personal (Ley 19.628) vs RUT tributario de proveedores, los bancos chilenos reales con auto-relleno de `CuentaRUT`, y las atribuciones exclusivas de `admin_ti` (edición con código OTP del titular, parámetros dinámicos, desbloqueo, auditoría forense y respaldo JSON) estén descritos de forma **idéntica y sin contradicciones** en los 4 documentos.
+
+1. **Estructura de archivos, alcance US1–US13 y métricas de pruebas:**
+   - Verifica que el árbol de archivos de `src/compras/` (incluyendo `visibilidad.js`, `cookies.js`, `asistente.js`, `gobernanza.js`, `auditoria.js`, `administracion.js`, etc.) sea idéntico en `README.md` y `plan.md`.
+   - Verifica que el alcance cubierto (`US1–US13`, `FR-001–FR-046`, `SC-001–SC-022`), el estado del proyecto (**MVP funcional, verificado y listo para entrega / implementación completada**) y la métrica real de suites/tests (`npx vitest run`) coincidan exactamente en `spec.md`, `plan.md`, `tasks.md` y `README.md`. 
+```
+
+**JC-38** · 2026-11-29 19:06 · Lista de prompts usados en el repositorio · `ses_dd6a7def7ffeyzE03Vt1QwZ6t0`
+
+- **Resultado**: sin commit (elaboración de este anexo)
+
+
 ---
 
 ## F. Síntesis
@@ -572,6 +893,7 @@ T101 → T104 → T109 → T118 → T110 solo backend (credito_a_favor) → T150
 - Prompts literales incorporados desde OpenCode: **3** (2 escritos por un integrante y 1 automático).
 - Prompts incorporados desde Claude Code: **30**, en 4 sesiones (19, 23 y 24 de noviembre); 3 con redacción ajustada.
 - Prompts literales incorporados de Maximiliano Cid (sección E.1): **6**, en 3 sesiones (15, 23 y 24 de noviembre); 3 con redacción ajustada.
+- Prompts literales incorporados de Julio Castro (sección E.2): **41**, en 18 sesiones (3, 17, 23, 24, 25 y 29 de noviembre); todos literales.
 - Prompts de especificación inicial: **2** (features 001 y 002).
 - Preguntas de clarificación registradas: **18**, en 5 sesiones (03, 17, 19, 23 y 25 de noviembre).
 - Ejecuciones de comandos SDD trazadas en Git: **27 entradas**, de los 6 integrantes.
