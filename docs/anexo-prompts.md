@@ -19,7 +19,7 @@ Los prompts se recuperaron de cuatro fuentes, en orden de fidelidad:
 | **C.** Sección `## Clarifications` de `specs/002-modulo-adquisiciones-compras/spec.md` | Preguntas y respuestas de cada sesión `/speckit.clarify` | **Literal** (Spec Kit las registra) |
 | **D.** Historial de commits de Git (`git log`) | Qué comando de Spec Kit/IA corrió cada integrante, cuándo y con qué resultado | **Reconstruido** (no es el texto del prompt) |
 
-**Limitación importante**: OpenCode y Claude Code guardan el historial **solo en el computador de quien los usó**, no en el repositorio. Por eso las secciones A y A2 contienen únicamente las sesiones del equipo de Bastián. Los prompts literales de los demás integrantes están en sus propios equipos y se incorporan en la sección E con el procedimiento descrito allí.
+**Limitación importante**: OpenCode y Claude Code guardan el historial **solo en el computador de quien los usó**, no en el repositorio. Por eso las secciones A y A2 contienen únicamente las sesiones del equipo de Bastián. Los prompts literales de los demás integrantes están en sus propios equipos y se incorporan en la sección E con el procedimiento descrito allí; Maximiliano Cid ya los aportó en la sección E.1.
 
 ---
 
@@ -477,7 +477,7 @@ Cada integrante debe pegar aquí los prompts que envió desde su propio equipo, 
 | Julio Castro | — | Pendiente |
 | Franco García | — | Pendiente |
 | Joaquín Westermeier | — | Pendiente |
-| Maximiliano Cid | — | Pendiente |
+| Maximiliano Cid | OpenCode | Incorporado (sección E.1) |
 
 ### Dónde está el historial en cada equipo
 
@@ -515,12 +515,63 @@ for sid, title, directory in con.execute('SELECT id, title, directory FROM sessi
 
 Uso: `python extraer_prompts.py C:\ruta\a\copia\opencode.db > mis_prompts.md`
 
+### E.1 Maximiliano Cid Cereceda
+
+- **Herramienta**: OpenCode
+- **Fuente**: historial local (`~/.local/share/opencode/opencode.db`), en las sesiones de los días 15 y 23 de noviembre de 2026, más una sesión del 24 de noviembre.
+- **Criterio de transcripción**: los prompts se transcriben de forma literal. Solo en los marcados como _(redacción ajustada)_ se corrigió la forma (ortografía, puntuación y lenguaje coloquial), sin cambiar la instrucción técnica. Se omitió un bloque `<system-reminder>` inyectado automáticamente por la herramienta en el último prompt, por no ser texto escrito por el integrante.
+
+**MC-01** · 2026-11-15 17:12:48 · Casos borde de privacidad y enmascaramiento · `ses_e1f28b562ffeMV6rqgCNVqLieG`
+
+- **Resultado**: commit `b5a7319` — casos borde de privacidad y enmascaramiento en `spec.md` (según sección D)
+
+```text
+Redacta la especificación técnica del archivo 002-modulo-adquisiciones-compras\spec.md explícitamente la definición y cobertura de los casos borde relacionados con privacidad y enmascaramiento de datos
+```
+
+**MC-02** · 2026-11-23 00:47:36 · Tareas pendientes en tasks del 002 · `ses_df97bcf59fferqey1uzT3i8oIk` _(redacción ajustada)_
+
+```text
+¿Qué tareas faltan por hacer en tasks del 002 y qué se necesita para hacerlas de buena manera?
+```
+
+**MC-03** · 2026-11-23 00:48:07 · Auditoría de tareas pendientes del 002 (subagente `@explore`) · `ses_df97b5479ffe0zDn4FHC0WawGL`
+
+```text
+Investiga el repositorio (sin modificar nada) para determinar el estado real de implementación de las tareas pendientes T101, T104, T108, T109, T110, T117, T118 y T119 de specs/002-modulo-adquisiciones-compras/tasks.md. Lee el código en src/compras/ (especialmente reglas.js, almacenamiento.js, facturas.js, devoluciones.js, solicitudes.js, cotizaciones.js, recepciones.js, ordenes-compra.js, trazabilidad.js, vista.js), los tests en tests/unit/compras y tests/integration/compras, y los artefactos data-model.md sección 10 y plan.md.
+```
+
+**MC-04** · 2026-11-23 00:54:54 · Entrega del informe de auditoría en modo solo lectura · `ses_df97b5479ffe0zDn4FHC0WawGL`
+
+```text
+No modifiques archivos y no hagas preguntas: entrega ahora el informe solicitado en modo solo lectura. Aunque haya decisiones abiertas, docúmalas como riesgos dentro de cada sección. Necesito para T101, T104, T108, T109, T110, T117, T118, T119: código actual con rutas/líneas, qué falta en producción y tests, decisiones/dependencias y orden recomendado. Si no pudiste leer algún archivo, indícalo explícitamente.
+```
+
+**MC-05** · 2026-11-23 01:14:33 · Corrección determinista de la alerta de fraude e implementación de T117/T119 · `ses_df96729b2ffeXrwEiu5pO5jB3T` _(redacción ajustada)_
+
+- **Resultado**: commit `549580f` — implementación de T117/T119/T107 (según sección D)
+
+```text
+Corrige el test de alerta de fraude de forma determinista: agrega un parámetro opcional hoy a aprobarPago en src/compras/facturas.js, pásalo a cuentaCambiadaRecientemente, ajusta tests/integration/compras/casos-limite.test.js:483 para usar '2026-11-03', conserva hoyISO() como valor por defecto en producción, formatea src/storage.js y tests/unit/storage.test.js, y ejecuta npx vitest run, npm run lint y npm run format:check. Trabaja en main, sin commits, en español y no modifiques la constitución ni los templates de .specify/. Realiza además los cambios para 117 y 119 usando tu recomendación.
+```
+
+**MC-06** · 2026-11-24 17:34 · Cómo abrir la página _(redacción ajustada)_
+
+- **Resultado**: commit `5c3e4bc` — implementación de T101–T151 (anulaciones, crédito, autoría) (según sección D)
+
+```text
+Regla: un solo dispositivo edita cada archivo. Trabajan en main, sin crear ramas ni hacer commits desde terminal. No modifiques el index.html. Realiza los cambios en estos archivos:
+Núcleo y auditoría: reglas.js, almacenamiento.js, ordenes-compra.js, recepciones.js, solicitudes.js, cotizaciones.js, facturas.js, devoluciones.js, trazabilidad.js, trazabilidad.test.js, reglas.test.js, casos-limite.test.js, flujo-compras.test.js
+T101 → T104 → T109 → T118 → T110 solo backend (credito_a_favor) → T150 solo backend (autoría/filtros) → T151 → T140
+```
+
 ---
 
 ## F. Síntesis
 
 - Prompts literales incorporados desde OpenCode: **3** (2 escritos por un integrante y 1 automático).
 - Prompts incorporados desde Claude Code: **30**, en 4 sesiones (19, 23 y 24 de noviembre); 3 con redacción ajustada.
+- Prompts literales incorporados de Maximiliano Cid (sección E.1): **6**, en 3 sesiones (15, 23 y 24 de noviembre); 3 con redacción ajustada.
 - Prompts de especificación inicial: **2** (features 001 y 002).
 - Preguntas de clarificación registradas: **18**, en 5 sesiones (03, 17, 19, 23 y 25 de noviembre).
 - Ejecuciones de comandos SDD trazadas en Git: **27 entradas**, de los 6 integrantes.
