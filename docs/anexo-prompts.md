@@ -473,7 +473,7 @@ Cada integrante debe pegar aquí los prompts que envió desde su propio equipo, 
 | Bastián Domke | OpenCode | Incorporado (sección A) |
 | Bastián Domke | Claude Code | Incorporado (sección A2) |
 | Bastián Domke | Copilot CLI | Pendiente de exportar |
-| Valentina Barrientos | — | Pendiente |
+| Valentina Barrientos | OpenCode | Incorporado (sección E.5) |
 | Julio Castro | OpenCode | Incorporado (sección E.2) |
 | Franco García | OpenCode | Incorporado (sección E.3) |
 | Joaquín Westermeier | OpenCode | Incorporado (sección E.4) |
@@ -1481,6 +1481,194 @@ no
 
 
 ---
+### E.5 Valentina Barrientos
+
+- **Herramienta**: OpenCode
+- **Fuente**: registro personal de prompts utilizados durante el desarrollo del módulo de Adquisiciones y Compras.
+- **Criterio de transcripción**: Los prompts usados fueron guardados en un archivo .txt personal, luego copiados y pegados en este .md. No se dispone de una exportación directa del historial local de OpenCode para verificar las fechas, horas e identificadores de sesión de cada mensaje, ya que se usaron varios modelos de IA dentro de OpenCode. Por esta razón, los textos se identifican como _(redacción ajustada)_ y no como transcripciones literales.
+
+**VB-01** · Fecha no consignada · Normalización y limpieza del proyecto ERP _(redacción ajustada)_
+
+- **Resultado**: sin commit individual identificado.
+
+```text
+Normaliza y limpia el proyecto ERP para dejar únicamente el módulo de Adquisiciones y Compras. Mantén el selector de Rol Activo y asegúrate de eliminar los elementos que no correspondan al alcance actual del proyecto. Documenta los avances y los cambios realizados en el README.md, procurando que la documentación refleje la estructura y el estado real del módulo.
+```
+
+**VB-02** · Fecha no consignada · Implementación y verificación de visibilidad de datos bancarios (T017/T093) _(redacción ajustada)_
+
+- **Resultado**: relacionado con los cambios de RBAC, privacidad y enmascaramiento registrados en la sección D; commit individual por confirmar.
+
+```text
+Implementa y verifica las tareas T017 y T093 relacionadas con la visibilidad de los datos bancarios según el rol activo.
+
+La visibilidad debe estar controlada por reglas configurables de permisos. Además, cuando se produzca un cambio de rol, el enmascaramiento de los datos bancarios debe actualizarse inmediatamente, evitando que permanezca visible información que el nuevo rol no tiene autorización para consultar.
+
+Comprueba que el comportamiento sea consistente con las reglas de acceso definidas en la especificación y que los cambios no generen inconsistencias en el resto del módulo.
+```
+
+**VB-03** · Fecha no consignada · Auditoría final de consistencia entre especificaciones y código _(redacción ajustada)_
+
+- **Resultado**: auditoría de solo lectura; sin commit (no se solicitó modificar archivos).
+
+```text
+Ejecuta una auditoría final pre-commit, exclusivamente de lectura, del módulo 002-modulo-adquisiciones-compras.
+
+El objetivo es comprobar la consistencia entre los artefactos de especificación y planificación ubicados en `specs/002-modulo-adquisiciones-compras` y la implementación real del código fuente.
+
+Revisa específicamente:
+
+1. La correspondencia entre `spec.md`, `plan.md`, `data-model.md` y `tasks.md`.
+2. La coherencia entre las historias de usuario, los requisitos funcionales y la implementación presente en `index.html`, `src/module-config.js`, `src/compras/` y `tests/`.
+3. Que las historias de usuario US1–US11 mantengan un formato uniforme.
+4. Que no existan problemas de severidad CRITICAL.
+5. Que las casillas `[x]` de `tasks.md` correspondan exactamente a funcionalidades implementadas y verificadas mediante pruebas.
+6. Que `index.html` no conserve vistas genéricas residuales y que el selector de roles mantenga los cinco perfiles: `solicitante`, `comprador`, `jefe_compras`, `bodega` y `admin_ti`.
+7. Que el enmascaramiento de datos bancarios aplique de acuerdo con los permisos definidos para `admin_ti` y `jefe_compras`.
+8. Que `trazabilidad.js` esté correctamente conectado con `devoluciones.js` y `facturas.js`.
+9. Que `src/storage.js` no presente modificaciones conflictivas ni alteraciones que comprometan el núcleo del proyecto.
+10. Que la suite completa de pruebas se ejecute correctamente.
+
+No modifiques ningún archivo durante la auditoría.
+
+Entrega un informe estructurado que identifique los hallazgos, su severidad, los archivos afectados y las inconsistencias encontradas.
+
+Si existen problemas, presenta las acciones de remediación recomendadas, pero no las ejecutes.
+
+Finalmente, proporciona el bloque de hook opcional `after_analyze` para documentar esta verificación.
+```
+
+**VB-04** · Fecha no consignada · Implementación de tareas pendientes de las fases 17–19 y mejoras UI/UX _(redacción ajustada)_
+
+- **Resultado**: relacionado con los avances de interfaz y navegación registrados en la sección D; commit individual por confirmar.
+
+```text
+Trabaja exclusivamente en la feature `002-modulo-adquisiciones-compras`.
+
+Revisa `tasks.md` y realiza las tareas pendientes correspondientes a las fases 17, 18 y 19, específicamente las tareas T125–T144.
+
+Además de completar las tareas, aprovecha de mejorar la interfaz y la experiencia de usuario (UI/UX), tomando como referencia las historias de usuario y los criterios de aceptación definidos en las especificaciones.
+
+Asegúrate de que las mejoras visuales respeten los flujos de trabajo, los permisos por rol y las reglas de negocio establecidas en `spec.md`.
+
+Actualiza la documentación y el estado de las tareas de acuerdo con lo que realmente quede implementado y probado.
+```
+
+**VB-05** · Fecha no consignada · Incorporación de IBM Plex Sans como tipografía principal _(redacción ajustada)_
+
+- **Resultado**: aplicación de criterios tipográficos en `index.html` y `src/styles.css`; commit individual por confirmar.
+
+```text
+Utiliza IBM Plex Sans como tipografía principal de la aplicación, manteniendo una identidad visual profesional y consistente con un sistema ERP empresarial.
+
+Integra la familia tipográfica desde Google Fonts en `index.html`, incluyendo los pesos 400, 500, 600 y 700, además de las variantes itálicas 400 y 500. Configura las conexiones previas necesarias para optimizar su carga.
+
+En `src/styles.css`, define la variable:
+
+--font-sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+Aplica esta tipografía al cuerpo de la aplicación, controles de formulario, botones, navegación y marca del sistema.
+
+Establece una jerarquía tipográfica clara:
+- h1: 1.65rem, peso 600.
+- h2: 1.05rem, peso 600.
+- h3: 0.95rem, peso 600.
+- Títulos y marca con espaciado entre letras ligeramente negativo.
+- Texto general con line-height de 1.5.
+- Suavizado de renderizado mediante antialiased.
+
+Para reforzar la estética empresarial:
+- Utiliza etiquetas de tablas en mayúsculas, con mayor espaciado entre letras y peso 600.
+- Aplica `font-variant-numeric: tabular-nums` a los valores estadísticos mediante `.stat-value`.
+- Mantén las etiquetas de navegación con peso 500.
+La tipografía debe integrarse de manera uniforme en toda la interfaz, sin afectar la funcionalidad ni la estructura existente.
+```
+
+**VB-06** · 2026-11-23 · Refinamiento visual del dashboard ERP mediante skills UI/UX *(redacción ajustada)*
+
+- **Resultado**: relacionado con los cambios de interfaz y uso de skills registrados en la sección D; commit individual por confirmar.
+
+```text
+Actúa aplicando principios avanzados de diseño UI/UX para dashboards ERP, utilizando los enfoques `frontend-design` y `ui-ux-pro-max`.
+
+Trabaja principalmente sobre `src/compras/` e `index.html`. No modifiques `src/storage.js` ni rompas las reglas definidas en `spec.md`.
+
+Implementa las siguientes mejoras:
+
+1. TARJETAS DE ACCIONES RÁPIDAS
+Reemplaza los nombres técnicos internos, como `crear_solicitud` y `emitir_oc`, por descripciones comprensibles para el usuario final. Por ejemplo: "Iniciar nuevo requerimiento" y "Generar orden a proveedor".
+Agrega iconos SVG minimalistas y un efecto hover sutil mediante `transform: translateY(-2px)`.
+
+1. TARJETAS KPI DEL PANEL
+Incorpora iconos en cada tarjeta KPI y utiliza bordes de acento diferenciados según el contexto:
+- Azul para montos comprometidos.
+- Ámbar para órdenes abiertas.
+- Verde esmeralda para montos aprobados a pago.
+
+1. HEADER Y SELECTOR DE ROL
+Elimina la duplicación visual de `admin_ti · Administrador TI` en la barra superior. Mantén un encabezado limpio, compacto y consistente.
+
+1. PENDIENTES POR ROL Y FLUJO DE COMPRAS
+Mejora visualmente la sección "Pendientes por rol", utilizando tarjetas interactivas y clicables que permitan navegar directamente a la pestaña correspondiente.
+Agrega un resumen visual del estado del ciclo de compras mediante barras de progreso implementadas exclusivamente con CSS.
+
+1. RESPONSIVIDAD DE PESTAÑAS
+Asegura que la barra de las 10 pestañas tenga desplazamiento horizontal limpio en pantallas pequeñas, sin provocar desbordamientos ni romper la distribución del contenido.
+
+Utiliza la skill `ui-ux-pro-max` para mejorar específicamente `src/compras/vista.js` e `index.html`, considerando las tarjetas KPI, tablas, badges de estado y acciones rápidas.
+
+Respeta los identificadores existentes, las pruebas y la estructura del proyecto. No modifiques `src/storage.js`.
+```
+
+**VB-07** · Fecha no consignada · Corrección de inconsistencias en FR-037 y actualización del estado de las fases *(redacción ajustada)*
+
+- **Resultado**: relacionado con las actualizaciones de especificaciones y planificación registradas en la sección D; commit individual por confirmar.
+
+```text
+De acuerdo con la inconsistencia I1 detectada durante el análisis, actualiza FR-037 y las aclaraciones correspondientes para mantener la decisión definida respecto al cambio de rol hacia `admin_ti`.
+
+Respecto de la inconsistencia I2, actualiza el estado de todas las fases de `tasks.md` para que reflejen la situación real del proyecto, con excepción de la fase 16, cuyo estado debe mantenerse sin modificaciones.
+
+Documenta las mejoras realizadas como refinamientos de experiencia de usuario (UX) en los artefactos que correspondan: `spec.md`, `plan.md`, `tasks.md` y `README.md`.
+
+Revisa las ambigüedades existentes y acláralas para mantener la coherencia entre las especificaciones, la planificación y la implementación.
+
+No marques como completadas tareas que no estén efectivamente implementadas y verificadas.
+```
+
+**VB-08** · Fecha no consignada · Formalización de decisiones mediante Spec Kit *(redacción ajustada)*
+
+- **Resultado**: sin commit individual identificado.
+
+```text
+Utiliza `/speckit.specify` para formalizar las decisiones tomadas durante el desarrollo del módulo y reflejarlas correctamente en la especificación.
+
+Asegúrate de que las decisiones queden expresadas de forma clara, sin ambigüedades y manteniendo la coherencia con los requisitos funcionales, las historias de usuario y las reglas de negocio existentes.
+```
+
+**VB-09** · Fecha no consignada · Revisión de la arquitectura de navegación mediante Spec Kit *(redacción ajustada)*
+
+- **Resultado**: sin commit individual identificado.
+
+```text
+Utiliza `/speckit.plan` para analizar la arquitectura de navegación actual del módulo de Adquisiciones y Compras.
+
+Evalúa si es necesario modificar la arquitectura de navegación de acuerdo con las decisiones formalizadas en la especificación.
+
+Si se requieren cambios, actualiza el plan de implementación para reflejarlos, manteniendo la coherencia entre la estructura del proyecto, las vistas disponibles y los permisos correspondientes a cada rol.
+```
+
+**VB-10** · Fecha no consignada · Diferenciación visual de privilegios del administrador TI mediante UI/UX *(redacción ajustada)*
+
+- **Resultado**: sin commit individual identificado.
+
+```text
+Utiliza la skill `ui-ux-pro-max` para incorporar un indicador visual que permita distinguir claramente los privilegios del rol `admin_ti`.
+
+Utiliza el color violeta como elemento de diferenciación visual para identificar este rol y sus privilegios dentro de la interfaz.
+
+La solución debe integrarse con el lenguaje visual del ERP, mantener una apariencia profesional y no alterar las reglas de permisos ni el comportamiento funcional del sistema.
+```
 
 ## F. Síntesis
 
@@ -1490,6 +1678,7 @@ no
 - Prompts literales incorporados de Julio Castro (sección E.2): **41**, en 18 sesiones (3, 17, 23, 24, 25 y 29 de noviembre); todos literales.
 - Prompts literales incorporados de Franco García (sección E.3): **38**, en 6 sesiones (3, 15, 16, 24 y 25 de noviembre); todos literales.
 - Prompts literales incorporados de Joaquín Westermeier (sección E.4): **23**, en 10 sesiones (19, 23 y 24 de noviembre); 12 con redacción ajustada.
+- Prompts de Valentina Barrientos (sección E.5): **10** registros reconstruidos desde su historial personal de OpenCode; todos con redacción ajustada. Sus contribuciones quedaron registradas en Git entre el 28 de octubre y el 26 de noviembre de 2026, mediante 12 commits..
 - Prompts de especificación inicial: **2** (features 001 y 002).
 - Preguntas de clarificación registradas: **18**, en 5 sesiones (03, 17, 19, 23 y 25 de noviembre).
 - Ejecuciones de comandos SDD trazadas en Git: **27 entradas**, de los 6 integrantes.
