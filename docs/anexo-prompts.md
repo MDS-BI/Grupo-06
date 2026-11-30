@@ -475,7 +475,7 @@ Cada integrante debe pegar aquí los prompts que envió desde su propio equipo, 
 | Bastián Domke | Copilot CLI | Pendiente de exportar |
 | Valentina Barrientos | — | Pendiente |
 | Julio Castro | OpenCode | Incorporado (sección E.2) |
-| Franco García | — | Pendiente |
+| Franco García | OpenCode | Incorporado (sección E.3) |
 | Joaquín Westermeier | — | Pendiente |
 | Maximiliano Cid | OpenCode | Incorporado (sección E.1) |
 
@@ -885,6 +885,369 @@ Realiza esta auditoría cruzada punto por punto y corrige cualquier discrepancia
 
 - **Resultado**: sin commit (elaboración de este anexo)
 
+### E.3 Franco García
+
+- **Herramienta**: OpenCode
+- **Fuente**: historial local (`~/.local/share/opencode/opencode.db`) del equipo de Franco García (`Fgarcia-l`), en 6 sesiones entre el 3 y el 25 de noviembre de 2026.
+- **Comando usado**: versión Windows del script de la sección anterior, ejecutada sobre la base local en modo solo lectura:
+  `python extraer_prompts.py %USERPROFILE%\.local\share\opencode\opencode.db > mis_prompts.md`
+- **Criterio de transcripción**: los prompts se transcriben de forma literal. Se omitieron los mensajes sintéticos de continuación automática (`Continue if you have next steps…`), las marcas de ejecución de herramientas (`The following tool was executed by the user`), los mensajes vacíos y la sesión que genera esta subsección; también se excluyeron las sesiones de orientación/apoyo ajenas al desarrollo ("Consulta sobre acceso", "Cambiar de carpeta" y "Cómo abrir la página").
+
+**FC-01** · 2026-11-03 16:25 · Reordenar las historias de usuario US1–US11 en `spec.md` y `tasks.md` · `ses_e5d207087ffenX3cAcik1PP5dk`
+
+- **Resultado**: commit `dc8c69c` — _us change 7 + clarify_ (2026-11-03 16:54)
+
+```text
+US1: Gestión de Proveedores
+2. US2: Solicitudes de Compra y Aprobación
+3. US3: Emisión de Órdenes de Compra (OC)
+4. US4: Recepción Física en Bodega
+5. US5: Panel de Control de Compras (Dashboard)
+6. US6: Cotizaciones y Comparativa Side-by-Side
+7. US7: Registro y Conciliación de Facturas
+8. US8: Catálogo de Productos por Proveedor
+9. US9: Evaluación de Desempeño de Proveedores
+10. US10: Exportación de Reportes en CSV
+11. ⁠US11: Registrar devoluciones y notas de crédito crea y reordena las historias de usuario en spec.md del modulo 2 y actualizalo en tasks.md 
+```
+
+**FC-02** · 2026-11-03 16:36 · Confirmación de la reordenación · `ses_e5d207087ffenX3cAcik1PP5dk`
+
+- **Resultado**: sin commit propio (incluido en `dc8c69c`)
+
+```text
+yes
+```
+
+**FC-03** · 2026-11-15 22:08 · Refinar las exportaciones con la codificación del plan · `ses_e1e1a23f2ffeax7kzxCeQXgpR8`
+
+- **Resultado**: commit `cb519e3` — _docs(purchasing): alinear exportaciones CSV con la codificación del plan_ (2026-11-15 22:30)
+
+```text
+necesito que refines spec.md, especificando que las exportaciones usen la codificación del plan
+```
+
+**FC-04** · 2026-11-15 22:18 · Detalle de los cambios realizados · `ses_e1e1a23f2ffeax7kzxCeQXgpR8`
+
+- **Resultado**: sin commit propio (incluido en `cb519e3`)
+
+```text
+dime que cambios hiciste y donde especificamente
+```
+
+**FC-05** · 2026-11-15 22:24 · Cómo hacer commit a la rama principal · `ses_e1e1a23f2ffeax7kzxCeQXgpR8`
+
+- **Resultado**: sin commit (procedimiento)
+
+```text
+como hago un commit de lo recien hecho para agregarlo a la rama principal
+```
+
+**FC-06** · 2026-11-15 22:32 · Verificación de que los cambios quedaron listos · `ses_e1e1a23f2ffeax7kzxCeQXgpR8`
+
+- **Resultado**: sin commit
+
+```text
+está listo?
+```
+
+**FC-07** · 2026-11-15 22:32 · Listado de los prompts de la sesión · `ses_e1e1a23f2ffeax7kzxCeQXgpR8`
+
+- **Resultado**: sin commit
+
+```text
+dejame un listado de los prompts de esta session
+```
+
+**FC-08** · 2026-11-16 12:48 · Análisis del módulo adquisiciones-compras · `ses_e1af4316effe6x15GW1IGU1pU2`
+
+- **Resultado**: sin commit propio (incluido en `0d7dfcf`)
+
+```text
+002-modulo-adquisiciones-compras
+```
+
+**FC-09** · 2026-11-16 12:54 · Corregir incidencias críticas e implementarlas · `ses_e1af4316effe6x15GW1IGU1pU2`
+
+- **Resultado**: commit `0d7dfcf` — _test 1_ (2026-11-16 13:31)
+
+```text
+Fix critical issues and /speckit.implement them
+```
+
+**FC-10** · 2026-11-16 13:19 · Continuar con las tareas pendientes de `tasks.md` · `ses_e1af4316effe6x15GW1IGU1pU2`
+
+- **Resultado**: sin commit propio (incluido en `0d7dfcf`)
+
+```text
+Continua con las tareas pendientes en tasks.md4
+```
+
+**FC-11** · 2026-11-16 13:20 · Repetir la instrucción de tareas pendientes · `ses_e1af4316effe6x15GW1IGU1pU2`
+
+- **Resultado**: sin commit propio (incluido en `0d7dfcf`)
+
+```text
+Continua con las tareas pendientes en tasks.md
+```
+
+**FC-12** · 2026-11-16 13:25 · Levantar la aplicación con `npm run dev` · `ses_e1af4316effe6x15GW1IGU1pU2`
+
+- **Resultado**: sin commit (ejecución local)
+
+```text
+npm run dev
+```
+
+**FC-13** · 2026-11-24 11:41 · Explicación de cuándo usar cada comando de Spec Kit · `ses_df1fec48dffeMpSSnxG2xsz2md`
+
+- **Resultado**: sin commit (consulta)
+
+```text
+explicame de forma super simple en que contextos usar que comandos del speckit
+```
+
+**FC-14** · 2026-11-24 11:52 · Crear una nota "Speckit" en Obsidian · `ses_df1fec48dffeMpSSnxG2xsz2md`
+
+- **Resultado**: sin commit (documento externo al repositorio)
+
+```text
+crea un archivo "Speckit" en obsidian con todo lo que me dijiste
+```
+
+**FC-15** · 2026-11-24 12:05 · Resumen de avance para el grupo y tareas faltantes · `ses_df1fec48dffeMpSSnxG2xsz2md`
+
+- **Resultado**: sin commit (mensaje de coordinación)
+
+```text
+Hola grupo! Les cuento lo que avancé hoy, ya está todo subido a main 👇
+
+✅ *LO QUE AVANCÉ (solo documentación, todavía no toqué código)*
+
+*1. Rediseño de permisos por rol*
+• admin_ti pasa a ser *administrador del sistema*: ya no aprueba, no emite OC, no recibe ni aprueba pagos. Solo edita datos bancarios, desbloquea proveedores y consulta la trazabilidad. Antes tenía "acceso total", así que una misma persona podía cambiar la cuenta bancaria de un proveedor y después aprobarle el pago (justo el fraude que dice mitigar nuestro §6).
+• La regla 8 (segregación de funciones) se aplica *sin excepciones*. Hoy recepciones.js exime a admin_ti, y eso se va a sacar.
+• Nueva matriz de visibilidad: cada rol ve solo las pantallas que le corresponden (FR-033).
+• Navegación agrupada en *Panel / Adquisiciones / Compras*, según las dos caras del data-model §1 (FR-034).
+• Panel con pendientes e indicadores propios de cada rol (FR-035).
+• Mejoras de UI: las acciones rápidas ya no muestran "crear_solicitud" o "emitir_oc", sino una descripción, y se saca la tarjeta "Sesión activa" (FR-036).
+
+*2. Login de Valentina documentado*
+• Lo dejé como FR-037 (ingreso simulado con clave de demo) y anoté en el §6 el riesgo de la clave fija en el código.
+
+*3. Dos decisiones nuevas*
+• *Todos los roles pueden crear solicitudes.* Pero nadie aprueba la suya: si el jefe de compras pide algo, lo aprueba el otro jefe de compras (se agrega un segundo jefe en la semilla). Descartamos que lo apruebe admin_ti porque contradice su rol, y el rol "gerente" queda como trabajo futuro.
+• *El rol queda fijo durante la sesión.* Si entras como comprador, no te puedes cambiar a admin con el selector: hay que cerrar sesión y volver a entrar. Así una misma sesión no puede actuar con dos roles.
+
+Todo quedó documentado en spec, data-model (v1.3), plan, research (con las alternativas descartadas, para la defensa), quickstart y contracts.
+
+📋 *LO QUE FALTA: implementar*
+Quedaron 34 tareas pendientes en tasks.md:
+• Fase 16 (T121-T124): permisos y matriz de visibilidad. Es la base y bloquea a las demás.
+• Fases 17-19 (T125-T144): navegación, panel por rol y mejoras de UI.
+• Fase 20 (T146-T155): crear solicitud para todos y rol fijo por sesión.
+• Siguen pendientes de antes: T101, T104, T108, T109, T110 y T118.
+
+Yo parto con la Fase 16. Esa fase toca almacenamiento.js, recepciones.js y las pruebas, así que porfa no editen esos archivos mientras tanto para no chocar. Si alguien quiere tomar otra fase, avise cuál.
+
+⚠️ Ojo: van a fallar algunas pruebas que usaban admin_ti para todo. Es esperable y se ajustan en T124.
+
+Recuerden que el congelamiento es el 26-nov. esto es lo que queda por hacer, dime que cosas faltan
+```
+
+**FC-16** · 2026-11-24 12:15 · Crear el plan de trabajo · `ses_df1fec48dffeMpSSnxG2xsz2md`
+
+- **Resultado**: sin commit (planificación)
+
+```text
+creemos el plan para ver por donde empezar
+```
+
+**FC-17** · 2026-11-24 12:34 · Implementar T121 y lo planificado del 24-nov · `ses_df1fec48dffeMpSSnxG2xsz2md`
+
+- **Resultado**: commit `eeab8a8` — _T121-T124, T135, T136, T141, T146, T147, T134 parcial, depende de T126_ (2026-11-24 13:06)
+
+```text
+implementa T121 y todo lo planificado del dia 24-nov, pero si ves que te quedas sin tokens antes de eso detente y dame un prompt que en conjunto con el contexto para la nueva memoria puedan continuar de la mejor forma la implementacion de tareas
+```
+
+**FC-18** · 2026-11-24 13:13 · Qué sigue según el plan · `ses_df1fec48dffeMpSSnxG2xsz2md`
+
+- **Resultado**: sin commit
+
+```text
+que viene ahora segun el plan?
+```
+
+**FC-19** · 2026-11-24 13:16 · Continuar con T125 y T126 · `ses_df1fec48dffeMpSSnxG2xsz2md`
+
+- **Resultado**: sin commit propio (T125/T126 se completan en commits posteriores)
+
+```text
+T125 y T126
+```
+
+**FC-20** · 2026-11-24 21:19 · Nueva paleta corporativa Carbón Pizarra + Azul Cobalto · `ses_defed584dffe61Ps0v3KsTx6OE`
+
+- **Resultado**: commit `2782c25` — _cambio de colores_ (2026-11-24 22:00)
+
+```text
+1. *Nueva Paleta Corporativa (Carbón Pizarra + Azul Cobalto):*
+   - Reemplaza el fondo azul marino anterior (#0B1120) por la siguiente escala neutra profesional en modo oscuro (manteniendo también compatibilidad limpia con el modo claro):
+     - Fondo base de pantalla: #1E2023
+     - Superficie de tarjetas, sidebar y header: #282A2E
+     - Bordes y divisores sutiles: #36393F
+     - Inputs y estados :hover: #32353B
+     - Texto principal: #F3F4F6 y texto secundario: #9CA3AF
+     - Color primario de acción (botones, pestaña/ítem activo, switch): #2563EB (hover #1D4ED8, borde/brillo #3B82F6)
+     - Conserva los colores semánticos suaves únicamente en iconos/badges de estado (#34D399 esmeralda, #FBBF24 ámbar, #F87171 alerta) y el indicador violeta #8B5CF6 exclusivo para admin_ti. 
+```
+
+**FC-21** · 2026-11-24 21:26 · Aclaración sobre el login y los colores semánticos · `ses_defed584dffe61Ps0v3KsTx6OE`
+
+- **Resultado**: sin commit propio (incluido en `2782c25`)
+
+```text
+si incluye el login, pero antes tengo una duda con esto  No se tocan semánticos light ni violeta admin_ti
+```
+
+**FC-22** · 2026-11-24 21:43 · Aplicar la misma paleta al administrador · `ses_defed584dffe61Ps0v3KsTx6OE`
+
+- **Resultado**: sin commit propio (incluido en `2782c25`)
+
+```text
+quiero que el admnin tenga la misma paleta de colores que pedí
+```
+
+**FC-23** · 2026-11-24 21:47 · Implementar la paleta · `ses_defed584dffe61Ps0v3KsTx6OE`
+
+- **Resultado**: commit `2782c25` — _cambio de colores_ (2026-11-24 22:00)
+
+```text
+implementa
+```
+
+**FC-24** · 2026-11-24 22:03 · Quitar elementos del login y explicar el CSV · `ses_defed584dffe61Ps0v3KsTx6OE`
+
+- **Resultado**: commit `d6ecfd9` — _Arreglos redundancias_ (2026-11-24 23:04)
+
+```text
+[Image 1] quita eso de la parte de login, [Image 2] y explicame que es eso de CSV
+```
+
+**FC-25** · 2026-11-24 22:12 · Quitar la clave de demostración, el CSV redundante y los guiones de estados · `ses_defed584dffe61Ps0v3KsTx6OE`
+
+- **Resultado**: sin commit propio (incluido en `d6ecfd9`)
+
+```text
+quita la parte donde te dan la clave para la demostracion y [Image 1]  esa parte, ya que para la demostracion ya está la parte de demo que te lleva a directorio interno para iniciar con cualquier usuario sin contraseña, tambien quita [Image 2] , es redundante y no hace nada, ya hay un boton para exportar csv, [Image 3] por ultimo hay un guion bajo en "en_cotizacion" que no deberia ir, quita el guion.
+```
+
+**FC-26** · 2026-11-24 22:27 · Quitar la clave genérica y normalizar los estados con guion · `ses_defed584dffe61Ps0v3KsTx6OE`
+
+- **Resultado**: sin commit propio (incluido en `d6ecfd9`)
+
+```text
+Clave genérica: Compras2026 tambien quitala
+¿Solo corregir “en_cotizacion”, o cualquier estado con guion visible (p. ej. recibida_parcial, aprobada_pago) en badges y filtros? cualquier estado con guion visible
+```
+
+**FC-27** · 2026-11-24 22:32 · Aprobación de los cambios · `ses_defed584dffe61Ps0v3KsTx6OE`
+
+- **Resultado**: sin commit propio (incluido en `d6ecfd9`)
+
+```text
+apruebo
+```
+
+**FC-28** · 2026-11-24 22:51 · Quitar el acceso por rol (modo demostración) · `ses_defed584dffe61Ps0v3KsTx6OE`
+
+- **Resultado**: sin commit propio (incluido en `d6ecfd9`)
+
+```text
+falta algo, hay que quitar el acceso por rol(modo demostracion)[Image 1] 
+```
+
+**FC-29** · 2026-11-24 22:54 · Implementar la eliminación del acceso por rol · `ses_defed584dffe61Ps0v3KsTx6OE`
+
+- **Resultado**: sin commit propio (incluido en `d6ecfd9`)
+
+```text
+implementa
+```
+
+**FC-30** · 2026-11-24 23:00 · Quitar el botón de modo demo · `ses_defed584dffe61Ps0v3KsTx6OE`
+
+- **Resultado**: commit `d6ecfd9` — _Arreglos redundancias_ (2026-11-24 23:04)
+
+```text
+[Image 1] modo demo hace lo mismo que Activar/Desactivar modo presentacion, quita el boton de modo demo
+```
+
+**FC-31** · 2026-11-25 15:42 · Remedición de los hallazgos C1, C2, G1, U2, I1 e I2 · `ses_debff6c4bffe4FCL15FI5z5PcX`
+
+- **Resultado**: commit `4388b42` — _Analyze, corrección de errores_ (2026-11-25 16:05)
+
+```text
+¿Quieres que sugiera ediciones concretas de remediación para los principales problemas (C1, C2, G1, U2, I1, I2)? No las aplicaré automáticamente. si
+```
+
+**FC-32** · 2026-11-25 15:50 · Aplicar I1 recomendado e incluir I3 · `ses_debff6c4bffe4FCL15FI5z5PcX`
+
+- **Resultado**: sin commit propio (incluido en `4388b42`)
+
+```text
+I1 opcion recomendada, incluye I3 tambien
+```
+
+**FC-33** · 2026-11-25 15:55 · Corregir los hallazgos seleccionados · `ses_debff6c4bffe4FCL15FI5z5PcX`
+
+- **Resultado**: commit `4388b42` — _Analyze, corrección de errores_ (2026-11-25 16:05)
+
+```text
+corrigelos
+```
+
+**FC-34** · 2026-11-25 16:07 · Qué queda por implementar · `ses_debff6c4bffe4FCL15FI5z5PcX`
+
+- **Resultado**: sin commit (consulta)
+
+```text
+que queda por implementar?
+```
+
+**FC-35** · 2026-11-25 16:33 · Confirmar tareas implementadas pero sin marcar · `ses_debff6c4bffe4FCL15FI5z5PcX`
+
+- **Resultado**: sin commit (consulta)
+
+```text
+es decir, todas las tareas están implementadas pero aun no marcadas en los documentos?
+```
+
+**FC-36** · 2026-11-25 16:34 · Corregir la documentación sin implementar tareas · `ses_debff6c4bffe4FCL15FI5z5PcX`
+
+- **Resultado**: commit `a2916fe` — _Correcion de documentacion de tareas T101, T104, T109, T110 y T118_ (2026-11-25 16:44)
+
+```text
+corrige la primera parte, aun no implementes ninguna tarea
+```
+
+**FC-37** · 2026-11-25 16:45 · Plan para implementar las últimas tareas · `ses_debff6c4bffe4FCL15FI5z5PcX`
+
+- **Resultado**: commit `a510a10` — _T127/T137/T139_ (2026-11-25 17:09)
+
+```text
+haz el plan para implementar las ultimas tareas
+```
+
+**FC-38** · 2026-11-25 16:50 · Detalle exacto de los cambios · `ses_debff6c4bffe4FCL15FI5z5PcX`
+
+- **Resultado**: sin commit propio (incluido en `a510a10`)
+
+```text
+dime exactamente que cambian
+```
+
 
 ---
 
@@ -894,6 +1257,7 @@ Realiza esta auditoría cruzada punto por punto y corrige cualquier discrepancia
 - Prompts incorporados desde Claude Code: **30**, en 4 sesiones (19, 23 y 24 de noviembre); 3 con redacción ajustada.
 - Prompts literales incorporados de Maximiliano Cid (sección E.1): **6**, en 3 sesiones (15, 23 y 24 de noviembre); 3 con redacción ajustada.
 - Prompts literales incorporados de Julio Castro (sección E.2): **41**, en 18 sesiones (3, 17, 23, 24, 25 y 29 de noviembre); todos literales.
+- Prompts literales incorporados de Franco García (sección E.3): **38**, en 6 sesiones (3, 15, 16, 24 y 25 de noviembre); todos literales.
 - Prompts de especificación inicial: **2** (features 001 y 002).
 - Preguntas de clarificación registradas: **18**, en 5 sesiones (03, 17, 19, 23 y 25 de noviembre).
 - Ejecuciones de comandos SDD trazadas en Git: **27 entradas**, de los 6 integrantes.
